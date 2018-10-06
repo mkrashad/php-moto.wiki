@@ -1,0 +1,3 @@
+# Welcome to the moto wiki, this is the best wiki ever!
+
+More to come soon...
